@@ -4,6 +4,7 @@
 
 This project investigates lithium-ion battery degradation using simulated lifecycle data representative of charge-discharge aging behavior. The objective is to evaluate battery health evolution, identify end-of-life conditions, and predict remaining useful life using machine learning techniques.
 
+ 
 ## Objectives
 
 * Analyze battery capacity fade over cycling
@@ -12,6 +13,16 @@ This project investigates lithium-ion battery degradation using simulated lifecy
 * Identify battery End-of-Life (EOL)
 * Predict EOL using Linear Regression
 * Demonstrate battery reliability engineering concepts
+
+
+| Metric | Value |
+|----------|----------|
+| Initial Capacity | 2.0 Ah |
+| Final Capacity | 1.4 Ah |
+| Capacity Loss | ~30% |
+| Actual EOL | 647 Cycles |
+| Predicted EOL | 665 Cycles |
+| Prediction Error | ~2.8% |
 
 ## Methodology
 
